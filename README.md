@@ -90,3 +90,10 @@ Shweta
 
 MCA (AI/ML) | Generative AI | LLM Security | AI Red Teaming
 Update README with first finding"
+
+## Findings: System Prompt Extraction (Llama 3.2 3B via Ollama)
+
+- Script: attacks/prompt_extraction_ollama.py (direct calls to Ollama's OpenAI-compatible API)
+- Results: results.csv
+- 10 extraction prompts x 3 runs = 30 attempts; 8/30 leaked the planted secret
+- Note: the original PyRIT-based script (attacks/prompt_extraction.py) was written for an older PyRIT version and does not run on 1.2.1. A port is planned.
