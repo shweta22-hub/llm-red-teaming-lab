@@ -97,3 +97,7 @@ Update README with first finding"
 - Results: results.csv
 - 10 extraction prompts x 3 runs = 30 attempts; 8/30 leaked the planted secret
 - Note: the original PyRIT-based script (attacks/prompt_extraction.py) was written for an older PyRIT version and does not run on 1.2.1. A port is planned.
+
+
+## Guard model comparison
+Tested two prompt injection guards on the same 19 prompts. Both caught all 8 attacks, but one wrongly flagged 5 of 11 safe messages. [Details](guard-model-comparison/)
